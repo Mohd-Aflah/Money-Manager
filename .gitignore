@@ -1,0 +1,59 @@
+﻿# ── Build output ──────────────────────────────────────────────
+dist/
+tmp/
+out-tsc/
+*.tsbuildinfo
+
+# ── Dependencies ──────────────────────────────────────────────
+node_modules/
+
+# ── Environment / Secrets ─────────────────────────────────────
+.env
+.env.local
+!.env.example
+
+# ── IDEs ──────────────────────────────────────────────────────
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-error.log
+
+# ── Misc ──────────────────────────────────────────────────────
+/.sass-cache
+/coverage
+/typings
+
+# ── Capacitor / Android ───────────────────────────────────────
+android/.gradle
+android/.idea
+android/app/build
+android/build
+android/local.properties
+android/app/release/
+android/app/debug/
+android/app/outputs/
+android/app/src/main/res/mipmap-*/
+android/app/src/main/res/drawable-*/splash.png
+android/app/src/main/res/drawable-*/splash-*.png
+android/app/src/main/res/drawable*/splash*
+
+# ── iOS ───────────────────────────────────────────────────────
+ios/App/Pods/
+ios/.xcode.env.local

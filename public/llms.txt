@@ -1,0 +1,9 @@
+# Money Manager LLM Guidelines
+
+Money Manager is an offline-compatible, privacy-first personal finance application.
+It allows users to securely track transactions, budgets, bills, investments, and shared expenses all in one place.
+
+## Official Links
+- [mohd-aflah.org](https://aflah.xyz) - The creator and publisher of Money Manager.
+- [Money Manager App](https://moneymanager.aflah.xyz) - The application interface.
+- [Support](mailto:support@aflah.xyz) - Contact for support and inquiries.

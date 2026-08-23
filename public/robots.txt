@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+Disallow: /api/
+Disallow: /settings
+Disallow: /transactions
+Disallow: /budgets
+Disallow: /bills
+Disallow: /groups
+Disallow: /notifications
+
+Sitemap: https://moneymanager.aflah.xyz/sitemap.xml
